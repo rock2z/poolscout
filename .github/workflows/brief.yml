@@ -1,0 +1,42 @@
+name: PoolScout brief
+
+# Re-run the scan on a schedule and publish the latest brief to GitHub Pages.
+# Runs entirely on the CoinGecko free tier unless a COINGECKO_API_KEY
+# repository secret is configured.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # daily, 06:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run scan
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          PYTHONPATH: src
+        run: python -m poolscout.main --pages 2 --out briefs
+      - name: Commit brief archive
+        run: |
+          git config user.name "poolscout-agent"
+          git config user.email "poolscout-agent@localhost"
+          git add briefs/
+          git commit -m "brief: scheduled scan" || echo "no changes"
+          git push || true
+      - name: Publish brief page
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: briefs
+      - uses: actions/deploy-pages@v4
