@@ -41,10 +41,12 @@ open briefs/index.html
 ![Terminal run](assets/terminal-run.png)
 
 No API key is required. With a CoinGecko Pro / Analyst key in
-`COINGECKO_API_KEY`, the key-gated token endpoints are used directly;
-without one, token info falls back to the GeckoTerminal public API (the
-same CoinGecko onchain dataset) and the Solana RPC checks carry the
-authority/concentration verdicts. Thresholds are configurable via env
+`COINGECKO_API_KEY`, the key-gated token endpoints adjudicate mint/freeze
+authority and holder concentration directly; without one, token info
+falls back to the GeckoTerminal public API (the same CoinGecko onchain
+dataset) and the Solana RPC checks carry the authority/concentration
+verdicts. Either way, a check that could not be performed reports
+`unknown` and caps the verdict at WATCH. Thresholds are configurable via env
 vars — see `.env.example`.
 
 A GitHub Actions workflow (`.github/workflows/brief.yml`) can re-run the
@@ -58,7 +60,8 @@ PoolScout is built on the CoinGecko onchain API (`api.coingecko.com/api/v3`):
 | Endpoint | Used for |
 |---|---|
 | `GET /onchain/networks/solana/new_pools` | The scan itself: new pools with creation time, reserve/liquidity, volume, transaction counts, price change, and base/quote token + DEX relationships. Works on the free tier without a key. |
-| `GET /onchain/networks/solana/tokens/{address}/info` | Project-presence check: websites, socials, `gt_score`. Key-gated (Pro/Analyst); sent as the `x-cg-pro-api-key` header when `COINGECKO_API_KEY` is set. |
+| `GET /onchain/networks/solana/tokens/{address}/info` | Project-presence check (websites, socials, `gt_score`) **plus mint/freeze authority and holder count/distribution** for Solana tokens. Key-gated (Pro/Analyst); sent as the `x-cg-pro-api-key` header when `COINGECKO_API_KEY` is set (base auto-switches to `pro-api.coingecko.com`). |
+| `GET /onchain/networks/solana/tokens/{address}/top_holders` | Holder concentration: top-1 / top-10 share of supply. Analyst tier and above. |
 | GeckoTerminal public API (`api.geckoterminal.com/api/v2`, CoinGecko's onchain data network) | No-key fallback for the token-info endpoint, so the agent degrades gracefully instead of failing. |
 
 Every API call the agent makes is recorded in the brief's JSON
