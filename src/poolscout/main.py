@@ -43,9 +43,23 @@ def run(pages: int | None = None, out_dir: str = "briefs") -> dict:
     def enrich(p: dict) -> dict:
         token = p.get("base_token")
         if token:
-            p["token_info"] = cg.token_info(token)
-            p["mint"] = rpc.mint_authorities(token)
-            if p["mint"].get("status") == "ok":
+            info = cg.token_info(token)
+            p["token_info"] = info
+            # Analyst token info adjudicates mint/freeze authority directly;
+            # Solana RPC is the fallback when CoinGecko does not report them.
+            if info.get("mint_authority_known") and info.get("freeze_authority_known"):
+                p["mint"] = {
+                    "status": "ok",
+                    "mint_authority": info.get("mint_authority"),
+                    "freeze_authority": info.get("freeze_authority"),
+                    "supply": None, "decimals": None,
+                    "source": info["via"],
+                }
+            else:
+                p["mint"] = rpc.mint_authorities(token)
+            # Holder concentration: Analyst top_holders first, RPC fallback.
+            p["holders"] = cg.top_holders(token)
+            if p["holders"].get("status") != "ok" and p["mint"].get("status") == "ok":
                 p["holders"] = rpc.holder_concentration(
                     token, p["mint"].get("supply"), p["mint"].get("decimals"))
         p["evaluation"] = evaluate(p, cfg)

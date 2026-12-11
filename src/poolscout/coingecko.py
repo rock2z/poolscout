@@ -81,9 +81,20 @@ class CoinGeckoClient:
             body = self._get(url, self.cfg.cg_headers)
             if body and body.get("data"):
                 a = body["data"].get("attributes", {})
+                # Solana token info also carries mint/freeze authority and
+                # holder distribution. Presence of the key matters: null ==
+                # renounced (known), absent == not reported (unknown).
+                holders = a.get("holders") or {}
+                dist = holders.get("distribution_percentage") or {}
                 return {"ok": True, "via": f"CoinGecko API GET /onchain/networks/{self.cfg.network}/tokens/{token}/info",
                         "name": a.get("name"), "symbol": a.get("symbol"),
-                        "gt_score": a.get("gt_score"), "holders": a.get("holders"),
+                        "gt_score": a.get("gt_score"),
+                        "holders_count": holders.get("count"),
+                        "holders_top10_pct": _num(dist.get("top_10")),
+                        "mint_authority_known": "mint_authority" in a,
+                        "mint_authority": a.get("mint_authority"),
+                        "freeze_authority_known": "freeze_authority" in a,
+                        "freeze_authority": a.get("freeze_authority"),
                         "websites": a.get("websites") or [],
                         "twitter": a.get("twitter_handle"), "telegram": a.get("telegram_handle"),
                         "description": (a.get("description") or "")[:280]}
@@ -93,11 +104,41 @@ class CoinGeckoClient:
             a = body["data"].get("attributes", {})
             return {"ok": True, "via": f"GeckoTerminal API (CoinGecko onchain data) GET /networks/{self.cfg.network}/tokens/{token}/info",
                     "name": a.get("name"), "symbol": a.get("symbol"),
-                    "gt_score": a.get("gt_score"), "holders": None,
+                    "gt_score": a.get("gt_score"), "holders_count": None,
+                    "holders_top10_pct": None,
+                    "mint_authority_known": False, "mint_authority": None,
+                    "freeze_authority_known": False, "freeze_authority": None,
                     "websites": a.get("websites") or [],
                     "twitter": a.get("twitter_handle"), "telegram": a.get("telegram_handle"),
                     "description": (a.get("description") or "")[:280]}
         return {"ok": False, "via": None}
+
+
+    def top_holders(self, token: str) -> dict:
+        """Holder concentration from the Analyst top_holders endpoint.
+
+        Returns the same shape as SolanaRPC.holder_concentration so the
+        rules engine does not care which source adjudicated.
+        """
+        if not self.cfg.cg_api_key:
+            return {"status": "unknown"}
+        url = f"{self.cfg.cg_base}/onchain/networks/{self.cfg.network}/tokens/{token}/top_holders"
+        body = self._get(url, self.cfg.cg_headers, {"holders": 10})
+        attrs = ((body or {}).get("data") or {}).get("attributes") or {}
+        rows = attrs.get("holders") or []
+        pcts = sorted((p for p in (_num(r.get("percentage")) for r in rows) if p is not None),
+                      reverse=True)
+        if not pcts:
+            return {"status": "unknown"}
+        return {
+            "status": "ok",
+            "top1_pct": round(pcts[0], 2),
+            "top10_pct": round(sum(pcts[:10]), 2),
+            "accounts_seen": len(pcts),
+            "note": "CoinGecko top_holders (beta); largest holder may be the "
+                    "pool/bonding-curve vault — top-1 is an upper bound.",
+            "source": f"CoinGecko API GET /onchain/networks/{self.cfg.network}/tokens/{token}/top_holders",
+        }
 
 
 def _num(v) -> Optional[float]:

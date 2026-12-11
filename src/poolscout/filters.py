@@ -74,11 +74,11 @@ def evaluate(pool: dict, cfg: Config, now: datetime | None = None) -> dict:
     else:
         add("Age", "pass", f"pool created {age:.1f}h ago", src_pool)
 
-    # 4/5. Mint & freeze authority (Solana RPC) ----------------------------------
+    # 4/5. Mint & freeze authority (CoinGecko Analyst token info, RPC fallback) ----------------------------------
     mint = pool.get("mint") or {}
     if mint.get("status") != "ok":
-        add("Mint authority", "unknown", "Solana RPC check unavailable this run", "Solana RPC getAccountInfo")
-        add("Freeze authority", "unknown", "Solana RPC check unavailable this run", "Solana RPC getAccountInfo")
+        add("Mint authority", "unknown", "authority check unavailable this run", "CoinGecko token info / Solana RPC getAccountInfo")
+        add("Freeze authority", "unknown", "authority check unavailable this run", "CoinGecko token info / Solana RPC getAccountInfo")
     else:
         if mint.get("mint_authority"):
             add("Mint authority", "fail",
@@ -91,11 +91,11 @@ def evaluate(pool: dict, cfg: Config, now: datetime | None = None) -> dict:
         else:
             add("Freeze authority", "pass", "renounced (freezeAuthority is null on-chain)", mint["source"])
 
-    # 6. Holder concentration (Solana RPC) ---------------------------------------
+    # 6. Holder concentration (CoinGecko top_holders, RPC fallback) ---------------------------------------
     holders = pool.get("holders") or {}
     if holders.get("status") != "ok":
-        add("Holder concentration", "unknown", "largest-accounts check unavailable this run",
-            "Solana RPC getTokenLargestAccounts")
+        add("Holder concentration", "unknown", "holder-concentration check unavailable this run",
+            "CoinGecko top_holders / Solana RPC getTokenLargestAccounts")
     elif holders["top1_pct"] > cfg.max_top1_holder_pct or holders["top10_pct"] > cfg.max_top10_holder_pct:
         add("Holder concentration", "fail",
             f"top-1 account holds {holders['top1_pct']}% of supply, top-10 hold {holders['top10_pct']}% "

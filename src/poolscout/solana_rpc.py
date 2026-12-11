@@ -11,6 +11,7 @@ of pretending the check passed.
 """
 from __future__ import annotations
 
+import time
 from typing import Optional
 
 import requests
@@ -78,8 +79,16 @@ class SolanaRPC:
         }
 
     def holder_concentration(self, mint: str, supply: Optional[float], decimals) -> dict:
-        """Top-1 / top-10 share of supply from getTokenLargestAccounts."""
+        """Top-1 / top-10 share of supply from getTokenLargestAccounts.
+
+        The public mainnet-beta endpoint throttles this specific method
+        hard (429 on shared egress IPs), so pace one retry after a pause;
+        still throttled -> honest "unknown", verdict caps at WATCH.
+        """
         res = self._call("getTokenLargestAccounts", [mint])
+        if not res or not res.get("value"):
+            time.sleep(self.cfg.request_pause_s)
+            res = self._call("getTokenLargestAccounts", [mint])
         if not res or not res.get("value") or not supply:
             return {"status": "unknown"}
         try:

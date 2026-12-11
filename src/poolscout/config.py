@@ -48,6 +48,12 @@ class Config:
     max_top10_holder_pct: float = field(default_factory=lambda: _f("POOLSCOUT_MAX_TOP10_HOLDER_PCT", 70.0))
     max_pool_age_hours: float = field(default_factory=lambda: _f("POOLSCOUT_MAX_POOL_AGE_HOURS", 48.0))
 
+    def __post_init__(self):
+        # Analyst/Pro keys live on pro-api.coingecko.com; the free/demo host
+        # rejects them. An explicit COINGECKO_API_BASE always wins.
+        if self.cg_api_key and "COINGECKO_API_BASE" not in os.environ:
+            self.cg_base = "https://pro-api.coingecko.com/api/v3"
+
     @property
     def cg_headers(self) -> dict:
         h = {"accept": "application/json"}
