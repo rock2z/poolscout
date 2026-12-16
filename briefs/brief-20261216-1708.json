@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-16T17:08:55+00:00",
+  "network": "solana",
+  "used_api_key": false,
+  "scanned": 0,
+  "enriched": 0,
+  "api_calls": [
+    {
+      "url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=1",
+      "status": 401
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=1",
+      "status": 401
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=2",
+      "status": 401
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=2",
+      "status": 401
+    }
+  ],
+  "pools": []
+}
