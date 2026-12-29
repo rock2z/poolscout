@@ -1,0 +1,3257 @@
+{
+  "generated_at": "2026-12-29T14:58:15+00:00",
+  "network": "solana",
+  "used_api_key": false,
+  "scanned": 40,
+  "enriched": 12,
+  "api_calls": [
+    {
+      "url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=1",
+      "status": 200
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools?page=2",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EFBond8JfMpmN1QpU8zDWMaoqzT8EZFzUiZr2Qv4FpAw/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/3LA7x59pqDPNdAMJ77AMEiW2g6tkwTKjsikWSDuwC6wL/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/FXXpeEBSkQ7Khit6Y19pu5ARd3coau6QpsT6PDhds2aX/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/J3cveXY5VRozYjm8oixpaCio6425YSgLFBGDtdLZpump/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4Ji8cLqZqjsYnaBLLhDY7WHzQW2od7AFLwavWonzNAcZ/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/4KRCzgZg7vEhtJKK7ZiunEUQj2JtNoujNxc7qYnDpump/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7776Vp8osvGtyntYfMpP5m5PNS8eAaczGEzn1557pump/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY/info",
+      "status": 429
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/GASxMcpcqM7NLGDWnzr9YYx17FNoFUCgAVPuYWD4CigA/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/UUXhhJiaktPBQ6TbMh1txhyQwEMzzYuAjBP8X3KRBzj/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Hn8vxMpf3xCMczDC8uS7LVtTYccLCjgH3egfjVh1pump/info",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/5HUYtgWVVkcJLj3irntvDQn9n9sP8N35VoEidMqSpump/info",
+      "status": 200
+    }
+  ],
+  "pools": [
+    {
+      "pool_address": "FUTfhue6QsyrKYqj5TiGpxjgLcCjFNgqVYTbsMmP3AjX",
+      "name": "CATCASH / SOL",
+      "created_at": "2026-12-29T14:54:27Z",
+      "reserve_in_usd": 126343.6967,
+      "fdv_usd": 66324.39376,
+      "base_token_price_usd": 6.696683179084393e-05,
+      "volume_h24": 19601.8717853365,
+      "volume_h1": 19601.8717853365,
+      "price_change_h24": 7.305,
+      "txns_h24": {
+        "buys": 65,
+        "sells": 21,
+        "buyers": 47,
+        "sellers": 13,
+        "unique_traders": 47
+      },
+      "base_token": "EFBond8JfMpmN1QpU8zDWMaoqzT8EZFzUiZr2Qv4FpAw",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/EFBond8JfMpmN1QpU8zDWMaoqzT8EZFzUiZr2Qv4FpAw/info",
+        "name": "Catcash",
+        "symbol": "CATCASH",
+        "gt_score": null,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [],
+        "twitter": "CatcashXSol",
+        "telegram": "Catcashsolana",
+        "description": "$CATCASH coming Solana"
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(EFBond8JfMpmN1QpU8zDWMaoqzT8EZFzUiZr2Qv4FpAw) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "WATCH",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "pass",
+            "detail": "reserve $126,344",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $19,602 from 47 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.0h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(EFBond8JfMpmN1QpU8zDWMaoqzT8EZFzUiZr2Qv4FpAw) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(EFBond8JfMpmN1QpU8zDWMaoqzT8EZFzUiZr2Qv4FpAw) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: None)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/EFBond8JfMpmN1QpU8zDWMaoqzT8EZFzUiZr2Qv4FpAw/info"
+          }
+        ],
+        "score": 67,
+        "age_hours": 0.023624509166666665
+      }
+    },
+    {
+      "pool_address": "DnTfGSRmx5y1mGFPe17s4HCFBV8ZbkP3RLoFecM56fX1",
+      "name": "HINU / SOL",
+      "created_at": "2026-12-29T14:54:31Z",
+      "reserve_in_usd": 13534.1402,
+      "fdv_usd": 8390.389568,
+      "base_token_price_usd": 8.176408639934678e-06,
+      "volume_h24": 14134.0419894468,
+      "volume_h1": 14134.0419894468,
+      "price_change_h24": 31.94,
+      "txns_h24": {
+        "buys": 74,
+        "sells": 55,
+        "buyers": 60,
+        "sellers": 25,
+        "unique_traders": 61
+      },
+      "base_token": "3LA7x59pqDPNdAMJ77AMEiW2g6tkwTKjsikWSDuwC6wL",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/3LA7x59pqDPNdAMJ77AMEiW2g6tkwTKjsikWSDuwC6wL/info",
+        "name": "Hinoki inu",
+        "symbol": "HINU",
+        "gt_score": null,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [],
+        "twitter": "Esotericgul/status/2137924885733155012",
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(3LA7x59pqDPNdAMJ77AMEiW2g6tkwTKjsikWSDuwC6wL) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "WATCH",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "pass",
+            "detail": "reserve $13,534",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $14,134 from 61 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.0h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(3LA7x59pqDPNdAMJ77AMEiW2g6tkwTKjsikWSDuwC6wL) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(3LA7x59pqDPNdAMJ77AMEiW2g6tkwTKjsikWSDuwC6wL) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: None)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/3LA7x59pqDPNdAMJ77AMEiW2g6tkwTKjsikWSDuwC6wL/info"
+          }
+        ],
+        "score": 58,
+        "age_hours": 0.0248666575
+      }
+    },
+    {
+      "pool_address": "34hfECziteuvbt1hSpD4nzyFLkEukGpWouRdshVE5vHz",
+      "name": "Bungen / SOL",
+      "created_at": "2026-12-29T14:54:13Z",
+      "reserve_in_usd": 1414.9477,
+      "fdv_usd": 1787.035592,
+      "base_token_price_usd": 1.787035592414638e-06,
+      "volume_h24": 5640.7069192624,
+      "volume_h1": 5640.7069192624,
+      "price_change_h24": -11.424,
+      "txns_h24": {
+        "buys": 78,
+        "sells": 82,
+        "buyers": 58,
+        "sellers": 59,
+        "unique_traders": 62
+      },
+      "base_token": "4KRCzgZg7vEhtJKK7ZiunEUQj2JtNoujNxc7qYnDpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/4KRCzgZg7vEhtJKK7ZiunEUQj2JtNoujNxc7qYnDpump/info",
+        "name": "The Quant",
+        "symbol": "Bungen",
+        "gt_score": 23.896103896103895,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [
+          "https://x.com/__alpoge__"
+        ],
+        "twitter": "thealexmorgan15/status/2137925157175886157",
+        "telegram": null,
+        "description": "Deployed using https://j7tracker.io"
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(4KRCzgZg7vEhtJKK7ZiunEUQj2JtNoujNxc7qYnDpump) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,415 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $5,641 from 62 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.0h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(4KRCzgZg7vEhtJKK7ZiunEUQj2JtNoujNxc7qYnDpump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(4KRCzgZg7vEhtJKK7ZiunEUQj2JtNoujNxc7qYnDpump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: 23.896103896103895)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/4KRCzgZg7vEhtJKK7ZiunEUQj2JtNoujNxc7qYnDpump/info"
+          }
+        ],
+        "score": 53,
+        "age_hours": 0.039376475
+      }
+    },
+    {
+      "pool_address": "Htw46CmjqoivrNpZoXcrW5R39MPZbuJjKHANs34yN2HP",
+      "name": "TOLY / SOL",
+      "created_at": "2026-12-29T14:54:15Z",
+      "reserve_in_usd": 1378.2379,
+      "fdv_usd": 1696.030828,
+      "base_token_price_usd": 1.6939668771588454e-06,
+      "volume_h24": 5340.1453214758,
+      "volume_h1": 5340.1453214758,
+      "price_change_h24": -5.774,
+      "txns_h24": {
+        "buys": 46,
+        "sells": 56,
+        "buyers": 43,
+        "sellers": 36,
+        "unique_traders": 43
+      },
+      "base_token": "7776Vp8osvGtyntYfMpP5m5PNS8eAaczGEzn1557pump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/7776Vp8osvGtyntYfMpP5m5PNS8eAaczGEzn1557pump/info",
+        "name": "Toly The Grey",
+        "symbol": "TOLY",
+        "gt_score": 22.857142857142858,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [],
+        "twitter": "solana/status/2021977851231338891",
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(7776Vp8osvGtyntYfMpP5m5PNS8eAaczGEzn1557pump) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,378 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $5,340 from 43 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.0h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(7776Vp8osvGtyntYfMpP5m5PNS8eAaczGEzn1557pump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(7776Vp8osvGtyntYfMpP5m5PNS8eAaczGEzn1557pump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: 22.857142857142858)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/7776Vp8osvGtyntYfMpP5m5PNS8eAaczGEzn1557pump/info"
+          }
+        ],
+        "score": 50,
+        "age_hours": 0.04116747722222223
+      }
+    },
+    {
+      "pool_address": "FSNYZT4KS3VamUc1F53xxUD6KPJcFAwkHSCWMAwusvBv",
+      "name": "MEME6900 / SOL",
+      "created_at": "2026-12-29T14:54:34Z",
+      "reserve_in_usd": 1436.8512,
+      "fdv_usd": 1817.171695,
+      "base_token_price_usd": 1.8171716952450035e-06,
+      "volume_h24": 3260.0466785812,
+      "volume_h1": 3260.0466785812,
+      "price_change_h24": -27.266,
+      "txns_h24": {
+        "buys": 20,
+        "sells": 18,
+        "buyers": 18,
+        "sellers": 14,
+        "unique_traders": 19
+      },
+      "base_token": "GASxMcpcqM7NLGDWnzr9YYx17FNoFUCgAVPuYWD4CigA",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/GASxMcpcqM7NLGDWnzr9YYx17FNoFUCgAVPuYWD4CigA/info",
+        "name": "Memecoin Index 6900",
+        "symbol": "MEME6900",
+        "gt_score": 23.896103896103895,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [
+          "https://github.com/constantterm/gln"
+        ],
+        "twitter": "matthew_sigel/status/2137925147889954871",
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 999999999.999999,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(GASxMcpcqM7NLGDWnzr9YYx17FNoFUCgAVPuYWD4CigA) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,437 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $3,260 from 19 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(GASxMcpcqM7NLGDWnzr9YYx17FNoFUCgAVPuYWD4CigA) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(GASxMcpcqM7NLGDWnzr9YYx17FNoFUCgAVPuYWD4CigA) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: 23.896103896103895)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/GASxMcpcqM7NLGDWnzr9YYx17FNoFUCgAVPuYWD4CigA/info"
+          }
+        ],
+        "score": 47,
+        "age_hours": 0.05427172027777778
+      }
+    },
+    {
+      "pool_address": "6aZnuHTzQmGhc6EmsmyKvkxQTT3wStbWfsh6gUk5cCnm",
+      "name": "Max / SOL",
+      "created_at": "2026-12-29T14:54:45Z",
+      "reserve_in_usd": 23685.4324220545,
+      "fdv_usd": 23575.61937,
+      "base_token_price_usd": 2.3921007329309936e-05,
+      "volume_h24": 779.282084957,
+      "volume_h1": 779.282084957,
+      "price_change_h24": 16.693,
+      "txns_h24": {
+        "buys": 3,
+        "sells": 1,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "base_token": "FXXpeEBSkQ7Khit6Y19pu5ARd3coau6QpsT6PDhds2aX",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "meteora-dbc",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/FXXpeEBSkQ7Khit6Y19pu5ARd3coau6QpsT6PDhds2aX/info",
+        "name": "Pontifex Maximus",
+        "symbol": "Max",
+        "gt_score": null,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [
+          "https://www.vaticannews.va/en/vatican-city/news/2026-12/max-puppy-welcomed-into-the-papal-household.html"
+        ],
+        "twitter": "Wisniewzki/status/2137857670002418174",
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(FXXpeEBSkQ7Khit6Y19pu5ARd3coau6QpsT6PDhds2aX) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "pass",
+            "detail": "reserve $23,685",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $779, 3 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.0h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(FXXpeEBSkQ7Khit6Y19pu5ARd3coau6QpsT6PDhds2aX) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(FXXpeEBSkQ7Khit6Y19pu5ARd3coau6QpsT6PDhds2aX) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: None)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/FXXpeEBSkQ7Khit6Y19pu5ARd3coau6QpsT6PDhds2aX/info"
+          }
+        ],
+        "score": 45,
+        "age_hours": 0.023405304999999998
+      }
+    },
+    {
+      "pool_address": "7qhRPdMqCKLRkKpfqJ3rhF76mzFsujTUCG3ByopV2r2r",
+      "name": "Bungen / SOL",
+      "created_at": "2026-12-29T14:54:24Z",
+      "reserve_in_usd": 4485.6855,
+      "fdv_usd": 11979.75938,
+      "base_token_price_usd": 1.3691944932589513e-05,
+      "volume_h24": 14013.1657902492,
+      "volume_h1": 14013.1657902492,
+      "price_change_h24": 116.453,
+      "txns_h24": {
+        "buys": 211,
+        "sells": 118,
+        "buyers": 184,
+        "sellers": 75,
+        "unique_traders": 190
+      },
+      "base_token": "J3cveXY5VRozYjm8oixpaCio6425YSgLFBGDtdLZpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/J3cveXY5VRozYjm8oixpaCio6425YSgLFBGDtdLZpump/info",
+        "name": "The Quant",
+        "symbol": "Bungen",
+        "gt_score": null,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [
+          "https://x.com/__alpoge__"
+        ],
+        "twitter": "thealexmorgan15/status/2137925157175886157",
+        "telegram": null,
+        "description": "Deployed using https://j7tracker.io"
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(J3cveXY5VRozYjm8oixpaCio6425YSgLFBGDtdLZpump) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $4,486 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $14,013 from 190 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.0h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(J3cveXY5VRozYjm8oixpaCio6425YSgLFBGDtdLZpump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(J3cveXY5VRozYjm8oixpaCio6425YSgLFBGDtdLZpump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: None)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/J3cveXY5VRozYjm8oixpaCio6425YSgLFBGDtdLZpump/info"
+          }
+        ],
+        "score": 45,
+        "age_hours": 0.03159643194444445
+      }
+    },
+    {
+      "pool_address": "H5rx1Leq1W7rKvfMwfpwndSgVv5DQT5B4XqnsYB7ttqn",
+      "name": "Bungen / SOL",
+      "created_at": "2026-12-29T14:54:28Z",
+      "reserve_in_usd": 1667.0309,
+      "fdv_usd": 2097.133482,
+      "base_token_price_usd": 2.097133481816586e-06,
+      "volume_h24": 2069.5614605089,
+      "volume_h1": 2069.5614605089,
+      "price_change_h24": -23.544,
+      "txns_h24": {
+        "buys": 26,
+        "sells": 21,
+        "buyers": 26,
+        "sellers": 14,
+        "unique_traders": 26
+      },
+      "base_token": "UUXhhJiaktPBQ6TbMh1txhyQwEMzzYuAjBP8X3KRBzj",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/UUXhhJiaktPBQ6TbMh1txhyQwEMzzYuAjBP8X3KRBzj/info",
+        "name": "The Quant",
+        "symbol": "Bungen",
+        "gt_score": 22.857142857142858,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [],
+        "twitter": "thealexmorgan15/status/2137925157175886157",
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(UUXhhJiaktPBQ6TbMh1txhyQwEMzzYuAjBP8X3KRBzj) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,667 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $2,070 from 26 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(UUXhhJiaktPBQ6TbMh1txhyQwEMzzYuAjBP8X3KRBzj) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(UUXhhJiaktPBQ6TbMh1txhyQwEMzzYuAjBP8X3KRBzj) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: 22.857142857142858)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/UUXhhJiaktPBQ6TbMh1txhyQwEMzzYuAjBP8X3KRBzj/info"
+          }
+        ],
+        "score": 45,
+        "age_hours": 0.05828176555555556
+      }
+    },
+    {
+      "pool_address": "E5U6q9TEfvdaYJGpefAAKHCcFdA83Yj2CXoRsVWYFnw9",
+      "name": "Coin / SOL",
+      "created_at": "2026-12-29T14:54:46Z",
+      "reserve_in_usd": 10181.5908417116,
+      "fdv_usd": 5419.691382,
+      "base_token_price_usd": 5.5288175852723635e-06,
+      "volume_h24": 0.2152775692,
+      "volume_h1": 0.2152775692,
+      "price_change_h24": 0.0,
+      "txns_h24": {
+        "buys": 2,
+        "sells": 0,
+        "buyers": 2,
+        "sellers": 0,
+        "unique_traders": 2
+      },
+      "base_token": "4Ji8cLqZqjsYnaBLLhDY7WHzQW2od7AFLwavWonzNAcZ",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/4Ji8cLqZqjsYnaBLLhDY7WHzQW2od7AFLwavWonzNAcZ/info",
+        "name": "The last coin",
+        "symbol": "Coin",
+        "gt_score": null,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [
+          "https://thelastcoin.fun"
+        ],
+        "twitter": "lastcoinPF",
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(4Ji8cLqZqjsYnaBLLhDY7WHzQW2od7AFLwavWonzNAcZ) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "pass",
+            "detail": "reserve $10,182",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $0, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.0h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(4Ji8cLqZqjsYnaBLLhDY7WHzQW2od7AFLwavWonzNAcZ) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(4Ji8cLqZqjsYnaBLLhDY7WHzQW2od7AFLwavWonzNAcZ) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: None)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/4Ji8cLqZqjsYnaBLLhDY7WHzQW2od7AFLwavWonzNAcZ/info"
+          }
+        ],
+        "score": 42,
+        "age_hours": 0.02782518138888889
+      }
+    },
+    {
+      "pool_address": "bKKZCNoYPN7Dr8Zg2VX9fFtRr1xNvftYYwFVvDRn4gt",
+      "name": "HINU / ZEC",
+      "created_at": "2026-12-29T14:54:27Z",
+      "reserve_in_usd": 3289.3891,
+      "fdv_usd": 3519.270112,
+      "base_token_price_usd": 3.7179340133025115e-06,
+      "volume_h24": 1848.8805809093,
+      "volume_h1": 1848.8805809093,
+      "price_change_h24": 77.788,
+      "txns_h24": {
+        "buys": 20,
+        "sells": 12,
+        "buyers": 20,
+        "sellers": 2,
+        "unique_traders": 20
+      },
+      "base_token": "6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY",
+      "quote_token": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "dex": "raydium-launchlab",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY/info",
+        "name": "Hinoki inu",
+        "symbol": "HINU",
+        "gt_score": 2.077922077922078,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [],
+        "twitter": "gentledev3312/status/2137925214591713547",
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 1000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $3,289 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "pass",
+            "detail": "24h volume $1,849 from 20 unique traders",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "pass",
+            "detail": "website/socials on file (gt_score: 2.077922077922078)",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/6dsktzm2y3drjAaW62tXmwbrdmk39rebmgVGEYXvkWYY/info"
+          }
+        ],
+        "score": 40,
+        "age_hours": 0.053842257777777784
+      }
+    },
+    {
+      "pool_address": "EkkEvt8z486exSkScXbKNYHAjsok1s8uyAYEjmjuYGWR",
+      "name": "MHM / USDC",
+      "created_at": "2026-12-29T14:54:29Z",
+      "reserve_in_usd": 2501.7458,
+      "fdv_usd": 5363.487212,
+      "base_token_price_usd": 1.02281311203836e-06,
+      "volume_h24": 27.9338432161,
+      "volume_h1": 27.9338432161,
+      "price_change_h24": -62.061,
+      "txns_h24": {
+        "buys": 9,
+        "sells": 9,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "base_token": "5HUYtgWVVkcJLj3irntvDQn9n9sP8N35VoEidMqSpump",
+      "quote_token": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/5HUYtgWVVkcJLj3irntvDQn9n9sP8N35VoEidMqSpump/info",
+        "name": "MENTAL HEALTH MATRIX",
+        "symbol": "MHM",
+        "gt_score": 1.038961038961039,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [],
+        "twitter": null,
+        "telegram": null,
+        "description": "The mental health matrix The Mental Health Matrix is a coin for traders who understand that the hardest chart to read is not on the screen, it is in your own head. Built for the mental health community, for people who trade through anxiety, depression, overthinking, burnout, and "
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(5HUYtgWVVkcJLj3irntvDQn9n9sP8N35VoEidMqSpump) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $2,502 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $28, 3 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(5HUYtgWVVkcJLj3irntvDQn9n9sP8N35VoEidMqSpump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(5HUYtgWVVkcJLj3irntvDQn9n9sP8N35VoEidMqSpump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "warn",
+            "detail": "no website or socials on file",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/5HUYtgWVVkcJLj3irntvDQn9n9sP8N35VoEidMqSpump/info"
+          }
+        ],
+        "score": 28,
+        "age_hours": 0.06286731361111111
+      }
+    },
+    {
+      "pool_address": "5XASKULGX7s3dZYbjYPJjiDXMBJhauKQartjt4RcQpY8",
+      "name": "2027 / SOL",
+      "created_at": "2026-12-29T14:55:06Z",
+      "reserve_in_usd": 2741.3385712456,
+      "fdv_usd": 6973.169466,
+      "base_token_price_usd": 3.4865847325246453e-06,
+      "volume_h24": 46.2233546536,
+      "volume_h1": 46.2233546536,
+      "price_change_h24": 104.662,
+      "txns_h24": {
+        "buys": 5,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "base_token": "Hn8vxMpf3xCMczDC8uS7LVtTYccLCjgH3egfjVh1pump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "token_info": {
+        "ok": true,
+        "via": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/Hn8vxMpf3xCMczDC8uS7LVtTYccLCjgH3egfjVh1pump/info",
+        "name": "2027",
+        "symbol": "2027",
+        "gt_score": 21.818181818181817,
+        "holders_count": null,
+        "holders_top10_pct": null,
+        "mint_authority_known": false,
+        "mint_authority": null,
+        "freeze_authority_known": false,
+        "freeze_authority": null,
+        "websites": [],
+        "twitter": null,
+        "telegram": null,
+        "description": ""
+      },
+      "mint": {
+        "status": "ok",
+        "mint_authority": null,
+        "freeze_authority": null,
+        "supply": 2000000000.0,
+        "decimals": 6,
+        "source": "Solana RPC getAccountInfo(Hn8vxMpf3xCMczDC8uS7LVtTYccLCjgH3egfjVh1pump) via https://api.mainnet-beta.solana.com"
+      },
+      "holders": {
+        "status": "unknown"
+      },
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $2,741 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $46, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "pass",
+            "detail": "renounced (mintAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(Hn8vxMpf3xCMczDC8uS7LVtTYccLCjgH3egfjVh1pump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "pass",
+            "detail": "renounced (freezeAuthority is null on-chain)",
+            "source": "Solana RPC getAccountInfo(Hn8vxMpf3xCMczDC8uS7LVtTYccLCjgH3egfjVh1pump) via https://api.mainnet-beta.solana.com"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "warn",
+            "detail": "no website or socials on file",
+            "source": "GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/Hn8vxMpf3xCMczDC8uS7LVtTYccLCjgH3egfjVh1pump/info"
+          }
+        ],
+        "score": 23,
+        "age_hours": 0.050166675833333334
+      }
+    },
+    {
+      "pool_address": "C7Nwrer7w3i1WEXCQuzKgUSPj9Asrco4che757weWYyK",
+      "name": "$NYAN / SOL",
+      "created_at": "2026-12-29T14:54:58Z",
+      "reserve_in_usd": 1276.91436773629,
+      "fdv_usd": 3236.008252,
+      "base_token_price_usd": 1.5897343084688689e-06,
+      "volume_h24": 9.1828378994,
+      "volume_h1": 9.1828378994,
+      "price_change_h24": 2.015,
+      "txns_h24": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "base_token": "DLQsyppAkDfFsqmSxPFEPhohvw8K5MjBCwwdY9Brpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,277 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $9, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 16,
+        "age_hours": 0.05481178027777778
+      }
+    },
+    {
+      "pool_address": "CBmxbKH4ouQ72aib1LczUuqnyXKkEbsYsakHoWAJzWGq",
+      "name": "$Huxazr / SOL",
+      "created_at": "2026-12-29T14:54:38Z",
+      "reserve_in_usd": 919.9051,
+      "fdv_usd": 2303.501324,
+      "base_token_price_usd": 1.1498089890599402e-06,
+      "volume_h24": 193.4675078298,
+      "volume_h1": 193.4675078298,
+      "price_change_h24": -31.267,
+      "txns_h24": {
+        "buys": 37,
+        "sells": 36,
+        "buyers": 8,
+        "sellers": 4,
+        "unique_traders": 8
+      },
+      "base_token": "HUDZguSmMk2XA4CXSFvDkWrUhTjQdmiFd8ffoSi4ZeZX",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $920 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $193, 8 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 16,
+        "age_hours": 0.06036735222222222
+      }
+    },
+    {
+      "pool_address": "D8X69BCc32Rbp711km25oDCiS4R4ZLpEDZhHwP7jPm12",
+      "name": "VELOCI / SOL",
+      "created_at": "2026-12-29T14:54:44Z",
+      "reserve_in_usd": 917.4955,
+      "fdv_usd": 2379.563206,
+      "base_token_price_usd": 1.269906539644499e-06,
+      "volume_h24": 2.0383605733,
+      "volume_h1": 2.0383605733,
+      "price_change_h24": -30.462,
+      "txns_h24": {
+        "buys": 9,
+        "sells": 10,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "base_token": "CxdmGQegvNyyRbkposRQB4GLWAPFTT9tqyQB4RPwbpkP",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $917 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $2, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 15,
+        "age_hours": 0.058700680000000005
+      }
+    },
+    {
+      "pool_address": "f5RGSuvHXDhPBDrRZM8jNor4SbpRBimecrb1J6BG4H6",
+      "name": "SONARC35 / SOL",
+      "created_at": "2026-12-29T14:54:29Z",
+      "reserve_in_usd": 1596.8446,
+      "fdv_usd": 3758.170276,
+      "base_token_price_usd": 1.8790851379476093e-06,
+      "volume_h24": 578.4119376857,
+      "volume_h1": 578.4119376857,
+      "price_change_h24": 12.133,
+      "txns_h24": {
+        "buys": 41,
+        "sells": 38,
+        "buyers": 7,
+        "sellers": 7,
+        "unique_traders": 7
+      },
+      "base_token": "7qNM5xfiPv4NN512s18CszndqdJSaYG4U2nk1uxpjEEn",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,597 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $578, 7 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 15,
+        "age_hours": 0.0628673611111111
+      }
+    },
+    {
+      "pool_address": "BkC8ZfWG4W2tEpBfEdvcDDm4yi5UK5u14DNKdfbwNQNT",
+      "name": "$NYAN / SOL",
+      "created_at": "2026-12-29T14:54:24Z",
+      "reserve_in_usd": 952.1978,
+      "fdv_usd": 2352.55262,
+      "base_token_price_usd": 1.0911720037337474e-06,
+      "volume_h24": 173.6221484241,
+      "volume_h1": 173.6221484241,
+      "price_change_h24": -30.807,
+      "txns_h24": {
+        "buys": 52,
+        "sells": 55,
+        "buyers": 6,
+        "sellers": 3,
+        "unique_traders": 6
+      },
+      "base_token": "7NvpHU6pd4E6YmTm5jDc5MGqwjfyssozBLCMLF9vpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $952 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $174, 6 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 15,
+        "age_hours": 0.06425625305555556
+      }
+    },
+    {
+      "pool_address": "HsHB6XnqJV9VR61B4oQbEYihXYdvxZBNj6X3kQrb6aNc",
+      "name": "THERM / SOL",
+      "created_at": "2026-12-29T14:54:20Z",
+      "reserve_in_usd": 5.8898,
+      "fdv_usd": 12.85777041,
+      "base_token_price_usd": 6.428885204842708e-09,
+      "volume_h24": 36.6559560782,
+      "volume_h1": 36.6559560782,
+      "price_change_h24": -99.618,
+      "txns_h24": {
+        "buys": 29,
+        "sells": 34,
+        "buyers": 10,
+        "sellers": 5,
+        "unique_traders": 10
+      },
+      "base_token": "Ed1KZaE8qvqfCfUBbSqpdic3fVVYdJXCkDT2QNXDMzsn",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $6 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $37, 10 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 15,
+        "age_hours": 0.0653673725
+      }
+    },
+    {
+      "pool_address": "HCYyx9pfUKtQCe6dAFzcFmGR3DnhgRnEsY3N3Ee8ZsXT",
+      "name": "RICK / SOL",
+      "created_at": "2026-12-29T14:54:19Z",
+      "reserve_in_usd": 1899.4719,
+      "fdv_usd": 3784.102206,
+      "base_token_price_usd": 1.8920511026986348e-06,
+      "volume_h24": 44.4303143883,
+      "volume_h1": 44.4303143883,
+      "price_change_h24": 12.74,
+      "txns_h24": {
+        "buys": 11,
+        "sells": 12,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "base_token": "Ch3vPsXLebwvmk4LGtcvmgUgcT7CfuQia2Nwb8LWpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,899 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $44, 3 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 15,
+        "age_hours": 0.0656451525
+      }
+    },
+    {
+      "pool_address": "CEu2pDymqDUP5c49AHrEtUzs38FV8tSsNeTveHYy8LJA",
+      "name": "obama / SOL",
+      "created_at": "2026-12-29T14:55:05Z",
+      "reserve_in_usd": 1783.3995,
+      "fdv_usd": 4551.893278,
+      "base_token_price_usd": 2.2759466392966843e-06,
+      "volume_h24": 152.5304183359,
+      "volume_h1": 152.5304183359,
+      "price_change_h24": 22.695,
+      "txns_h24": {
+        "buys": 4,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 4
+      },
+      "base_token": "Ft53dVKw417aHP3rwb1dT13rCaxJatNnjjGpumBzpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,783 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $153, 4 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 14,
+        "age_hours": 0.05286732972222222
+      }
+    },
+    {
+      "pool_address": "9Y2VLrC4mryRrHzWk4fXAc3RV2PGFCyGapBEsDLNg4qt",
+      "name": "ORBIT / SOL",
+      "created_at": "2026-12-29T14:54:53Z",
+      "reserve_in_usd": 820.5376,
+      "fdv_usd": 2236.043836,
+      "base_token_price_usd": 1.118021918361532e-06,
+      "volume_h24": 84.6697423191,
+      "volume_h1": 84.6697423191,
+      "price_change_h24": -33.318,
+      "txns_h24": {
+        "buys": 28,
+        "sells": 22,
+        "buyers": 6,
+        "sellers": 3,
+        "unique_traders": 6
+      },
+      "base_token": "BKGmbsp8Wgmqz3H6sft8KPxCx9BGmgUTzAEkLytgquDU",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $821 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $85, 6 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 14,
+        "age_hours": 0.05620067305555555
+      }
+    },
+    {
+      "pool_address": "3ttNFyCN5fS7UEwskhSgZmsu7eijQ3DayeqVyNbvCQPj",
+      "name": "flodor / SOL",
+      "created_at": "2026-12-29T14:54:48Z",
+      "reserve_in_usd": 231.7087,
+      "fdv_usd": 982.1802568,
+      "base_token_price_usd": 2.572124392858214e-07,
+      "volume_h24": 256.3046316644,
+      "volume_h1": 256.3046316644,
+      "price_change_h24": -70.693,
+      "txns_h24": {
+        "buys": 26,
+        "sells": 20,
+        "buyers": 8,
+        "sellers": 5,
+        "unique_traders": 8
+      },
+      "base_token": "A1gFbQU8LkLNhdkPkU3pfe4sXC4QqAvLPCad5UEeJrwN",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $232 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $256, 8 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 14,
+        "age_hours": 0.05758956722222222
+      }
+    },
+    {
+      "pool_address": "3ZjtDCcWApjMpmVcHGe9y5Ppzt7pWL4tSxmz3H1nfnm6",
+      "name": "SHARK / SOL",
+      "created_at": "2026-12-29T14:54:44Z",
+      "reserve_in_usd": 183.5398,
+      "fdv_usd": 758.6461154,
+      "base_token_price_usd": 3.911979327806005e-07,
+      "volume_h24": 54.0402216874,
+      "volume_h1": 54.0402216874,
+      "price_change_h24": -77.407,
+      "txns_h24": {
+        "buys": 22,
+        "sells": 17,
+        "buyers": 4,
+        "sellers": 3,
+        "unique_traders": 4
+      },
+      "base_token": "AzgVXoSMGAuaxXAc4Qq4ssmQWL5iLjbH67w33jW2N6cR",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $184 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $54, 4 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 14,
+        "age_hours": 0.058700681944444444
+      }
+    },
+    {
+      "pool_address": "Hw87BfEnpLnNQceyK4PyJM37VXrGoCrQ3KXMYqnYpjww",
+      "name": "$CRUISE / SOL",
+      "created_at": "2026-12-29T14:54:22Z",
+      "reserve_in_usd": 1942.7205,
+      "fdv_usd": 4929.500456,
+      "base_token_price_usd": 2.668053377877746e-06,
+      "volume_h24": 126.4704755965,
+      "volume_h1": 126.4704755965,
+      "price_change_h24": 44.836,
+      "txns_h24": {
+        "buys": 40,
+        "sells": 31,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "base_token": "6K3qV7PXy2Z8RKqKKASr3NDpVBJECJ3aQKuVkuzCpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,943 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $126, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 14,
+        "age_hours": 0.06481181055555556
+      }
+    },
+    {
+      "pool_address": "DF6qWvnZ1zzB8NwuYgG1rr2fLeePKPbdbbwQD1W6WMAt",
+      "name": "2027 / SOL",
+      "created_at": "2026-12-29T14:54:49Z",
+      "reserve_in_usd": 678.8293,
+      "fdv_usd": 635.2189774,
+      "base_token_price_usd": 1.9852563296387556e-07,
+      "volume_h24": 490.7289682325,
+      "volume_h1": 490.7289682325,
+      "price_change_h24": -81.167,
+      "txns_h24": {
+        "buys": 33,
+        "sells": 22,
+        "buyers": 15,
+        "sellers": 7,
+        "unique_traders": 15
+      },
+      "base_token": "9cgWNhd2Ss46miVmRBamER5bUabxSsAWvm4RJhjUpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $679 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $491, 15 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 13,
+        "age_hours": 0.05731178777777778
+      }
+    },
+    {
+      "pool_address": "EFCeFckt4KU1uNCduTkQGF3U9SnfYxiHTx5SUiLQTpvf",
+      "name": "obama / SOL",
+      "created_at": "2026-12-29T14:54:33Z",
+      "reserve_in_usd": 1508.3721,
+      "fdv_usd": 3827.759512,
+      "base_token_price_usd": 1.913879755808117e-06,
+      "volume_h24": 95.7870079024,
+      "volume_h1": 95.7870079024,
+      "price_change_h24": 12.568,
+      "txns_h24": {
+        "buys": 6,
+        "sells": 4,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "base_token": "HwiKChxD2Rm5HRMxqne2dcnhYakG1oFaQCWkspP8pump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,508 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $96, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 13,
+        "age_hours": 0.06175624444444445
+      }
+    },
+    {
+      "pool_address": "BsEGeUk7Qamo32Jqr7hV3XumR1NEwmMaYrWKiHFz879D",
+      "name": "greyium / SOL",
+      "created_at": "2026-12-29T14:55:07Z",
+      "reserve_in_usd": 1478.468,
+      "fdv_usd": 3731.445216,
+      "base_token_price_usd": 1.865722607564254e-06,
+      "volume_h24": 7.2122778788,
+      "volume_h1": 7.2122778788,
+      "price_change_h24": 30.075,
+      "txns_h24": {
+        "buys": 8,
+        "sells": 5,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "base_token": "FzzoTLj4fWxjmnvNZyjGiiwDzm2SV5TZDu6mdvwxTUBP",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,478 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $7, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 12,
+        "age_hours": 0.05231177083333333
+      }
+    },
+    {
+      "pool_address": "DAacdwJuHHZvV7SjFhN49A7XP23YtwcwcWyAqAYpzJM4",
+      "name": "PROUD / SOL",
+      "created_at": "2026-12-29T14:54:18Z",
+      "reserve_in_usd": 1993.5698,
+      "fdv_usd": 5684.496316,
+      "base_token_price_usd": 2.273252163701134e-06,
+      "volume_h24": 16.343900513,
+      "volume_h1": 16.343900513,
+      "price_change_h24": 69.239,
+      "txns_h24": {
+        "buys": 14,
+        "sells": 8,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "base_token": "8DyENorDSLmnFigsuwtQyDB9APTxRD3akdtqysCrYrYc",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,994 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $16, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 12,
+        "age_hours": 0.06592293194444444
+      }
+    },
+    {
+      "pool_address": "BmyZELJVP4u9ijebBDL2hjD7TBALe3G5CzLbumWXUYdP",
+      "name": "CASH / SOL",
+      "created_at": "2026-12-29T14:55:02Z",
+      "reserve_in_usd": 255.987619270398,
+      "fdv_usd": 3732.28073,
+      "base_token_price_usd": 3.254336949624323e-07,
+      "volume_h24": 4.2665095558,
+      "volume_h1": 4.2665095558,
+      "price_change_h24": 11.4,
+      "txns_h24": {
+        "buys": 2,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "base_token": "BoKjyLEG3vrq5wQZdrAA36sUPEbfamUnKsqaetKViEkK",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $256 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $4, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 11,
+        "age_hours": 0.053700665277777775
+      }
+    },
+    {
+      "pool_address": "9kj92zFxCmHvYiuL7icjpmW7wcoSh63ewdwycYXWFpts",
+      "name": "WOFL / SOL",
+      "created_at": "2026-12-29T14:54:37Z",
+      "reserve_in_usd": 1339.7066,
+      "fdv_usd": 1689.246026,
+      "base_token_price_usd": 1.6892460257757857e-06,
+      "volume_h24": 23.7434845708,
+      "volume_h1": 23.7434845708,
+      "price_change_h24": 0.753,
+      "txns_h24": {
+        "buys": 2,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "base_token": "4Yz41Pdm2W3p8FhHtPAP8eQ8Rn2ZAXPKf6LpyXampump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,340 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $24, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 11,
+        "age_hours": 0.060645131666666664
+      }
+    },
+    {
+      "pool_address": "BjNYXEgZhohq4Z42zfphcssfbbCDDb2oeFMdEygXpoSW",
+      "name": "COLDFEET / SOL",
+      "created_at": "2026-12-29T14:54:17Z",
+      "reserve_in_usd": 1475.9797,
+      "fdv_usd": 1859.953808,
+      "base_token_price_usd": 1.8599538078808436e-06,
+      "volume_h24": 934.5910378947,
+      "volume_h1": 934.5910378947,
+      "price_change_h24": -13.918,
+      "txns_h24": {
+        "buys": 7,
+        "sells": 14,
+        "buyers": 7,
+        "sellers": 6,
+        "unique_traders": 7
+      },
+      "base_token": "FqJKiH3vvXbGUTbKFzM5uMP4NMuT5rkRsZpgWhJ9pump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,476 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $935, 7 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 11,
+        "age_hours": 0.06620071111111112
+      }
+    },
+    {
+      "pool_address": "71XmjMHy4vFLhDjodWXTjUydcP6yysyAjYit2G3gMsuT",
+      "name": "STANCIL / SOL",
+      "created_at": "2026-12-29T14:54:21Z",
+      "reserve_in_usd": 1215.4114,
+      "fdv_usd": 4800.611902,
+      "base_token_price_usd": 2.400305950562624e-06,
+      "volume_h24": 62.8012913826,
+      "volume_h1": 62.8012913826,
+      "price_change_h24": 41.151,
+      "txns_h24": {
+        "buys": 9,
+        "sells": 3,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "base_token": "84V9cgQ7bqHKBjNWvKByDWHVDi5BsFdTnka5vCWapump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,215 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $63, 2 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 9,
+        "age_hours": 0.06508959194444444
+      }
+    },
+    {
+      "pool_address": "825Jbin2tuFZkF17jm3gjVmaKyBpzJwHh7mLwv3urJb3",
+      "name": "Coin / SOL",
+      "created_at": "2026-12-29T14:54:21Z",
+      "reserve_in_usd": 4.4059,
+      "fdv_usd": 40.63954664,
+      "base_token_price_usd": 4.063954663504735e-08,
+      "volume_h24": 300.5495727375,
+      "volume_h1": 300.5495727375,
+      "price_change_h24": -99.25,
+      "txns_h24": {
+        "buys": 14,
+        "sells": 1,
+        "buyers": 13,
+        "sellers": 1,
+        "unique_traders": 13
+      },
+      "base_token": "H6BUdcT4hcX4yBm6cWNVCvh8o2EXfJgf8bmyyeCCro7P",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pumpswap",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $4 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $301, 13 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 7,
+        "age_hours": 0.06508959027777778
+      }
+    },
+    {
+      "pool_address": "64YqWeSgV3z4bvFXpLfKc6n6G6ysTBtuQ9ELTXmFoxmB",
+      "name": "TOLY / SOL",
+      "created_at": "2026-12-29T14:55:01Z",
+      "reserve_in_usd": 1331.56384604028,
+      "fdv_usd": 2006.086971,
+      "base_token_price_usd": 1.678935626944831e-06,
+      "volume_h24": 192.8167472137,
+      "volume_h1": 192.8167472137,
+      "price_change_h24": 0.0,
+      "txns_h24": {
+        "buys": 3,
+        "sells": 0,
+        "buyers": 3,
+        "sellers": 0,
+        "unique_traders": 3
+      },
+      "base_token": "E68Mje7JZ3AqeYzmzxNufVRPjrX7F4keESZhyBE4pump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,332 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $193, 3 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 6,
+        "age_hours": 0.053978445
+      }
+    },
+    {
+      "pool_address": "7KWTuLPQbKDSAur4bHQqQUcqG87xiP4JCczzN8vDaM78",
+      "name": "Thalobankf / SOL",
+      "created_at": "2026-12-29T14:54:58Z",
+      "reserve_in_usd": 2001.74791467247,
+      "fdv_usd": 4532.29525,
+      "base_token_price_usd": 2.526676563230888e-06,
+      "volume_h24": 0.8280264489,
+      "volume_h1": 0.8280264489,
+      "price_change_h24": 13.438,
+      "txns_h24": {
+        "buys": 2,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "base_token": "GCg2RPZjWDXEipGhbU1whrhwdwYKLCi5LNLxq3f62PKv",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $2,002 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $1, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 6,
+        "age_hours": 0.05481178222222222
+      }
+    },
+    {
+      "pool_address": "B1kRSt4Qf4ybgb4Qhzf7FxfeLrKgLUYb7qiTP9RinZnf",
+      "name": "GrenCAT / SOL",
+      "created_at": "2026-12-29T14:54:53Z",
+      "reserve_in_usd": 789.418102155647,
+      "fdv_usd": 3365.718018,
+      "base_token_price_usd": 1.030874575353287e-06,
+      "volume_h24": 0.7675035112,
+      "volume_h1": 0.7675035112,
+      "price_change_h24": 0.0,
+      "txns_h24": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "base_token": "2cbtvNZk7X9TXq8Gcy8pfZKGSpXgFDxpYB5HkzWTpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $789 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $1, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 6,
+        "age_hours": 0.056200674722222226
+      }
+    },
+    {
+      "pool_address": "5quLpRA89vxaPVJcKHnnhU64eJehA65p2TFrHJ9vWyp9",
+      "name": "BabyPump / SOL",
+      "created_at": "2026-12-29T14:54:42Z",
+      "reserve_in_usd": 1365.06322989667,
+      "fdv_usd": 1721.174165,
+      "base_token_price_usd": 1.7794571658062795e-06,
+      "volume_h24": 51.9981279941,
+      "volume_h1": 51.9981279941,
+      "price_change_h24": 0.0,
+      "txns_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "base_token": "3AJf5tUtf4BdQbvBF5P1AMjiHpJcohMER7nF3q9spump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,365 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $52, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=1"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 6,
+        "age_hours": 0.05925623916666667
+      }
+    },
+    {
+      "pool_address": "B2drbrALV73p1rcdXPFcopU5ooyYLYFdbkz6LqacWiqS",
+      "name": "RUSHPADV2 / RUSH",
+      "created_at": "2026-12-29T14:54:27Z",
+      "reserve_in_usd": 1691.10926740782,
+      "fdv_usd": 1691.139005,
+      "base_token_price_usd": 1.691139004592706e-06,
+      "volume_h24": 2.973720359,
+      "volume_h1": 2.973720359,
+      "price_change_h24": 0.0,
+      "txns_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "base_token": "6YSPNiLfNmR8SvsN9sUoqnn3DpfaLdbN2cKoKZMD9ukH",
+      "quote_token": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+      "dex": "stonkfun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,691 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $3, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 6,
+        "age_hours": 0.06342291833333333
+      }
+    },
+    {
+      "pool_address": "2eNEWtd3rhcgQatoykCbyYSteVtPg1oTkswGcjjSzu81",
+      "name": "GREENWICH / SOL",
+      "created_at": "2026-12-29T14:54:21Z",
+      "reserve_in_usd": 1927.3583,
+      "fdv_usd": 51579.81202,
+      "base_token_price_usd": 5.163519113988601e-05,
+      "volume_h24": 62.9589652821,
+      "volume_h1": 62.9589652821,
+      "price_change_h24": 14.371,
+      "txns_h24": {
+        "buys": 24,
+        "sells": 0,
+        "buyers": 24,
+        "sellers": 0,
+        "unique_traders": 24
+      },
+      "base_token": "2QwAHo28VWDdQHyuXH8RfByR3XWVJG4VJp6q6vyLvhra",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "orca",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,927 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $63, 24 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 6,
+        "age_hours": 0.06508959333333333
+      }
+    },
+    {
+      "pool_address": "7aHjf8p196NpnJ934TzLMyYjM1FvSPNq1ABQqLScLXw8",
+      "name": "2027 / SOL",
+      "created_at": "2026-12-29T14:54:17Z",
+      "reserve_in_usd": 1328.47675046975,
+      "fdv_usd": 1675.043186,
+      "base_token_price_usd": 1.679504110443803e-06,
+      "volume_h24": 1.1826426774,
+      "volume_h1": 1.1826426774,
+      "price_change_h24": 0.0,
+      "txns_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "base_token": "KnfBLxnfGnMEG5SPwgKvZkUCGBbtBELZbwpiVqtpump",
+      "quote_token": "So11111111111111111111111111111111111111112",
+      "dex": "pump-fun",
+      "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2",
+      "evaluation": {
+        "verdict": "REJECT",
+        "checks": [
+          {
+            "check": "Liquidity",
+            "status": "fail",
+            "detail": "reserve $1,328 < floor $5,000",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Activity",
+            "status": "fail",
+            "detail": "24h volume $1, 1 unique traders (floor $1,000 / 10 traders)",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Age",
+            "status": "pass",
+            "detail": "pool created 0.1h ago",
+            "source": "CoinGecko API GET /onchain/networks/solana/new_pools?page=2"
+          },
+          {
+            "check": "Mint authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Freeze authority",
+            "status": "unknown",
+            "detail": "authority check unavailable this run",
+            "source": "CoinGecko token info / Solana RPC getAccountInfo"
+          },
+          {
+            "check": "Holder concentration",
+            "status": "unknown",
+            "detail": "holder-concentration check unavailable this run",
+            "source": "CoinGecko top_holders / Solana RPC getTokenLargestAccounts"
+          },
+          {
+            "check": "Project presence",
+            "status": "unknown",
+            "detail": "token info unavailable (needs CoinGecko API key or GT fallback)",
+            "source": "CoinGecko token info"
+          }
+        ],
+        "score": 6,
+        "age_hours": 0.06620071305555555
+      }
+    }
+  ]
+}
