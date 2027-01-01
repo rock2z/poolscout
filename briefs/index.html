@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoolScout Brief — 2026-12-31T14:27:41+00:00</title>
+<title>PoolScout Brief — 2027-01-01T14:55:23+00:00</title>
 <style>
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:2rem auto;max-width:960px;padding:0 1rem;color:#14213d;background:#fafafa}
 h1{margin-bottom:.2rem} .sub{color:#555;margin-top:0}
@@ -12,283 +12,363 @@ table{border-collapse:collapse;width:100%;font-size:.88rem} td{border-top:1px so
 .summary{display:flex;gap:1rem;flex-wrap:wrap} .pill{background:#fff;border:1px solid #ddd;border-radius:999px;padding:.4rem .9rem}
 </style></head><body>
 <h1>🔭 PoolScout — Solana New-Pool Brief</h1>
-<p class="sub">Generated 2026-12-31T14:27:41+00:00 · scanned 27 new pools on Solana ·
+<p class="sub">Generated 2027-01-01T14:55:23+00:00 · scanned 35 new pools on Solana ·
 mode: free tier, no API key</p>
 <div class="summary">
-<span class="pill">✅ PASS: 0</span><span class="pill">👀 WATCH: 2</span><span class="pill">⛔ REJECT: 25</span>
+<span class="pill">✅ PASS: 0</span><span class="pill">👀 WATCH: 2</span><span class="pill">⛔ REJECT: 33</span>
 </div>
 <p>Hard filters: liquidity floor, real trading activity, mint &amp; freeze authority renounced on-chain,
 holder concentration limits. A pool is only a PASS when every check was actually performed and passed —
 unverifiable checks land in WATCH, never silently in PASS.</p>
 
 <article class="card" style="border-left:6px solid #9a6a00">
-  <h3>P27 / SOL <span class="verdict" style="color:#9a6a00">👀 WATCH</span></h3>
-  <p class="meta">Pool <code>29og3Ss7JFtM2C2GARr5919mmAWPmJ3ai4XLLRXBm4v4</code> · DEX pumpswap
-  · created 2026-12-31T14:23:35Z
-  · reserve $1,254,044
-  · 24h volume $942,994
-  · PoolScout score <b>95/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✓</td><td><b>Liquidity</b></td><td>reserve $1,254,044</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $942,994 from 17 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump/info</td></tr></table>
+  <h3>Grandpa / SOL <span class="verdict" style="color:#9a6a00">👀 WATCH</span></h3>
+  <p class="meta">Pool <code>Cpi2n3DrNvSrfqhTmMd44SZzrFREsKa5jV1kP6CTircm</code> · DEX pumpswap
+  · created 2027-01-01T14:51:16Z
+  · reserve $12,602
+  · 24h volume $2,567
+  · PoolScout score <b>48/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✓</td><td><b>Liquidity</b></td><td>reserve $12,602</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $2,567 from 93 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(D8oXm93Y4LVPJ7L1fDTJVXxaQtnfqEYJzFCV7FcYT5iV) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(D8oXm93Y4LVPJ7L1fDTJVXxaQtnfqEYJzFCV7FcYT5iV) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: None)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/D8oXm93Y4LVPJ7L1fDTJVXxaQtnfqEYJzFCV7FcYT5iV/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #9a6a00">
-  <h3>雷龙 / SOL <span class="verdict" style="color:#9a6a00">👀 WATCH</span></h3>
-  <p class="meta">Pool <code>5f88UiMzRCAH4HLyUJjWTuBy5Pjy5wigzL6wdcUM86uU</code> · DEX pumpswap
-  · created 2026-12-31T14:23:33Z
-  · reserve $20,278
-  · 24h volume $7,587
-  · PoolScout score <b>57/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✓</td><td><b>Liquidity</b></td><td>reserve $20,278</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $7,587 from 17 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(6HQ9bozurogVTtj7k3My5e6dF2iER7rzRPB76mGM33aT) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(6HQ9bozurogVTtj7k3My5e6dF2iER7rzRPB76mGM33aT) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 31.376623376623375)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/6HQ9bozurogVTtj7k3My5e6dF2iER7rzRPB76mGM33aT/info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>Airdrop / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>5XubSt6JPdwTm9awa7TntjMjzmRSRBrNvNjEEQEtTLht</code> · DEX pumpswap
-  · created 2026-12-31T14:23:39Z
-  · reserve $27,406
-  · 24h volume $2
-  · PoolScout score <b>49/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✓</td><td><b>Liquidity</b></td><td>reserve $27,406</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $2, 11 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(GLh3RqjLtYzc5Y98wSsS2o4wmG3CwKMkHpu6s98fmxd1) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(GLh3RqjLtYzc5Y98wSsS2o4wmG3CwKMkHpu6s98fmxd1) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 30.33766233766234)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/GLh3RqjLtYzc5Y98wSsS2o4wmG3CwKMkHpu6s98fmxd1/info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>AGI / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>29okea7Cv1ahxQJQakZqT8rfir5H85kKz25LgRmsrkqW</code> · DEX pump-fun
-  · created 2026-12-31T14:23:26Z
-  · reserve $1,530
-  · 24h volume $3,085
+  <h3>LAUNCH2027 / SOL <span class="verdict" style="color:#9a6a00">👀 WATCH</span></h3>
+  <p class="meta">Pool <code>Cahf8xbKzQ2A2MfQZTCs9VV3jYkfmi2Utb65qHmTyXh4</code> · DEX pumpswap
+  · created 2027-01-01T14:51:30Z
+  · reserve $11,766
+  · 24h volume $1,204
   · PoolScout score <b>48/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,530 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $3,085 from 36 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(AdmfsNtdTei2CHhzgWXrn1JEMUMUg6Qo2bXTz1oJ31LA) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(AdmfsNtdTei2CHhzgWXrn1JEMUMUg6Qo2bXTz1oJ31LA) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 23.896103896103895)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/AdmfsNtdTei2CHhzgWXrn1JEMUMUg6Qo2bXTz1oJ31LA/info</td></tr></table>
+  <table><tr><td>✓</td><td><b>Liquidity</b></td><td>reserve $11,766</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $1,204 from 54 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(Bvf68NeNnXdmFfpoeFgZWPa8PuXJG1FMbg4rCg7MG3pJ) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(Bvf68NeNnXdmFfpoeFgZWPa8PuXJG1FMbg4rCg7MG3pJ) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/Bvf68NeNnXdmFfpoeFgZWPa8PuXJG1FMbg4rCg7MG3pJ/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>autopilot / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>DZ4dNzX1orQu5B46YG4zYDybhVspG7wUgvTpifk3rTfj</code> · DEX pumpswap
-  · created 2026-12-31T14:23:47Z
-  · reserve $21,127
-  · 24h volume $188
-  · PoolScout score <b>47/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✓</td><td><b>Liquidity</b></td><td>reserve $21,127</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $188, 15 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(GTEFTZ1AvdhJCHNikVHTqNrjavgckcXfzh5SK5pevkru) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(GTEFTZ1AvdhJCHNikVHTqNrjavgckcXfzh5SK5pevkru) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 29.298701298701303)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/GTEFTZ1AvdhJCHNikVHTqNrjavgckcXfzh5SK5pevkru/info</td></tr></table>
+  <h3>ANTICANCER / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>3P3V9GVJHgXG4T7HDhGKCPvC6VyoTXdkob7Tc6oHXHtJ</code> · DEX pump-fun
+  · created 2027-01-01T14:51:31Z
+  · reserve $3,049
+  · 24h volume $9,491
+  · PoolScout score <b>45/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $3,049 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $9,491 from 137 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(4LUDnGphpoZGNQyWUZwjkYP4ya1jYChSLnH4cquApump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(4LUDnGphpoZGNQyWUZwjkYP4ya1jYChSLnH4cquApump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: None)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/4LUDnGphpoZGNQyWUZwjkYP4ya1jYChSLnH4cquApump/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>Shenzhen / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>4voxai9wbMgNBdCSsquUmEcPqRxd9MQuoQAQfd771ptt</code> · DEX pump-fun
-  · created 2026-12-31T14:23:27Z
-  · reserve $1,585
-  · 24h volume $3,592
-  · PoolScout score <b>47/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,585 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $3,592 from 36 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(9dHk7VZ7HKstBhNXnB9gsymbyQoqanBbpxczS5Kxpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(9dHk7VZ7HKstBhNXnB9gsymbyQoqanBbpxczS5Kxpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 23.896103896103895)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/9dHk7VZ7HKstBhNXnB9gsymbyQoqanBbpxczS5Kxpump/info</td></tr></table>
+  <h3>DEX / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>AmMeAgHEM5NsfRxRkVJbG4FDEnFZcPAv1CwB995Rpv8n</code> · DEX pump-fun
+  · created 2027-01-01T14:51:16Z
+  · reserve $1,350
+  · 24h volume $2,124
+  · PoolScout score <b>43/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,350 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $2,124 from 13 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(6g67zMqcq86TKj5zbh7Zvj7tFUJGxxP98QnDcgsSpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(6g67zMqcq86TKj5zbh7Zvj7tFUJGxxP98QnDcgsSpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 21.818181818181817)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/6g67zMqcq86TKj5zbh7Zvj7tFUJGxxP98QnDcgsSpump/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>glowcat / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>DYLJ2aame1CSgpXpPQXcvHSums87DXepBLis1BcPdPqk</code> · DEX pump-fun
-  · created 2026-12-31T14:23:26Z
-  · reserve $1,606
-  · 24h volume $2,115
-  · PoolScout score <b>47/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,606 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $2,115 from 20 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(94k73aZq4kNTR6KvTXzeB1vYqcm7Wm2CcxumHsXVpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(94k73aZq4kNTR6KvTXzeB1vYqcm7Wm2CcxumHsXVpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 23.896103896103895)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/94k73aZq4kNTR6KvTXzeB1vYqcm7Wm2CcxumHsXVpump/info</td></tr></table>
+  <h3>100x / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>HK1zTvi3Gp146MWigoNciMJTmEgmTehp1zR8nfFMByRw</code> · DEX meteora-dbc
+  · created 2027-01-01T14:51:54Z
+  · reserve $20,383
+  · 24h volume $726
+  · PoolScout score <b>42/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✓</td><td><b>Liquidity</b></td><td>reserve $20,383</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $726, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(DwezJaxH2safvQf6iqnmjk6fP66ZdLeGB3E75TZnKjxH) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(DwezJaxH2safvQf6iqnmjk6fP66ZdLeGB3E75TZnKjxH) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: None)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/DwezJaxH2safvQf6iqnmjk6fP66ZdLeGB3E75TZnKjxH/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>PQC / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>BbBwLjh3YhvG2T7RqYVk19ADNdBxNyricHVEn7tAW38k</code> · DEX pump-fun
-  · created 2026-12-31T14:23:35Z
-  · reserve $1,784
-  · 24h volume $1,172
-  · PoolScout score <b>41/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,784 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $1,172 from 17 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(NeVXqu7xWpuvy34gnEDgcM7npUb1Dz6x4vJuhw6pump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(NeVXqu7xWpuvy34gnEDgcM7npUb1Dz6x4vJuhw6pump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 27.012987012987015)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/NeVXqu7xWpuvy34gnEDgcM7npUb1Dz6x4vJuhw6pump/info</td></tr></table>
+  <h3>Legmar / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>2kN1f3CAfjn27QzFXMuZ8pMFWRpwzoQUyGkWfdceeyuB</code> · DEX pump-fun
+  · created 2027-01-01T14:51:51Z
+  · reserve $2,236
+  · 24h volume $1,488
+  · PoolScout score <b>39/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $2,236 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $1,488 from 22 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(7JuPF25i5EWKf4CMrVMyfBUKvBANKvaTesiKaQ2Upump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(7JuPF25i5EWKf4CMrVMyfBUKvBANKvaTesiKaQ2Upump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: None)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/7JuPF25i5EWKf4CMrVMyfBUKvBANKvaTesiKaQ2Upump/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>dogbaton / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>AXij7evFDMJsyAKaUiTk9Hnv7RbxKqoHR6zLzt9eYRpX</code> · DEX pump-fun
-  · created 2026-12-31T14:23:30Z
-  · reserve $2,193
-  · 24h volume $54
+  <h3>DOLLY / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>8uufHptCC3rGhvhuScs4PKgXEwjeS4JDDvD7sWcGy61f</code> · DEX pump-fun
+  · created 2027-01-01T14:51:09Z
+  · reserve $1,457
+  · 24h volume $599
+  · PoolScout score <b>33/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,457 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $599, 7 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(2an4LGMwgXMgp2pjS2SKeTxbBTPyS2XfEkNUPg9uPbtp) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(2an4LGMwgXMgp2pjS2SKeTxbBTPyS2XfEkNUPg9uPbtp) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>✓</td><td><b>Project presence</b></td><td>website/socials on file (gt_score: 20.77922077922078)</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/2an4LGMwgXMgp2pjS2SKeTxbBTPyS2XfEkNUPg9uPbtp/info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>PHANTOM / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>B2MSS43AknV1u8VrkYCVL2BMumWTnWoYeqDbFiFjzfLD</code> · DEX pump-fun
+  · created 2027-01-01T14:51:20Z
+  · reserve $2,997
+  · 24h volume $1,419
+  · PoolScout score <b>29/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $2,997 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $1,419, 7 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.0h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(4TPFDTkDASu26UscmPJogNfGiSLmLKD659Z5DBSipump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(4TPFDTkDASu26UscmPJogNfGiSLmLKD659Z5DBSipump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/4TPFDTkDASu26UscmPJogNfGiSLmLKD659Z5DBSipump/info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>FERSPE / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>7iBRg1HJmqgJLUzpHzJGmF9fRF8uYmxauJfYYBV8VE9T</code> · DEX pump-fun
+  · created 2027-01-01T14:51:16Z
+  · reserve $2,944
+  · 24h volume $119
   · PoolScout score <b>27/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $2,193 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $54, 6 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(FkvsKUDwdVrmsvGELC7Ps1u9NYAGbXSmMNjnmNxJpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(FkvsKUDwdVrmsvGELC7Ps1u9NYAGbXSmMNjnmNxJpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/FkvsKUDwdVrmsvGELC7Ps1u9NYAGbXSmMNjnmNxJpump/info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>Boy / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>Hoa9PeV4xWuoJsY3MQvudHdpPiYJHNbS52Kcj2BoKyVt</code> · DEX pump-fun
-  · created 2026-12-31T14:23:40Z
-  · reserve $1,953
-  · 24h volume $164
-  · PoolScout score <b>27/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,953 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $164, 3 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(BNZfiGA1nuS7xWmNJx27oCSXf5d4RZKPtuc3T2zxpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(BNZfiGA1nuS7xWmNJx27oCSXf5d4RZKPtuc3T2zxpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/BNZfiGA1nuS7xWmNJx27oCSXf5d4RZKPtuc3T2zxpump/info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>HUXIUX / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>D38PeU7zRjbaSa28YHHJFUR3HPCmqQH5HtuFbp9cXtmv</code> · DEX pump-fun
-  · created 2026-12-31T14:23:51Z
-  · reserve $2,827
-  · 24h volume $5
-  · PoolScout score <b>22/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $2,827 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $5, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(55uucsq1baHe6d7D8MSnNnYCorWjk7V6XYicczqVcP6m) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(55uucsq1baHe6d7D8MSnNnYCorWjk7V6XYicczqVcP6m) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/55uucsq1baHe6d7D8MSnNnYCorWjk7V6XYicczqVcP6m/info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>LUCY / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>4GPY1XrR3ZvvG1KYLbHfoHPrUzoKCauETTAK8heGWUno</code> · DEX pump-fun
-  · created 2026-12-31T14:23:48Z
-  · reserve $2,000
-  · 24h volume $110
-  · PoolScout score <b>22/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $2,000 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $110, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(B1YHAF95USYKZEJESHzcxtAUoJVLgGegW8CiqPcpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(B1YHAF95USYKZEJESHzcxtAUoJVLgGegW8CiqPcpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/B1YHAF95USYKZEJESHzcxtAUoJVLgGegW8CiqPcpump/info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>CORN / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>91Cdh5oCwuQTLJvrkD2r3sNqedVQGumn4zYqWHLbG6FD</code> · DEX pump-fun
-  · created 2026-12-31T14:23:45Z
-  · reserve $716
-  · 24h volume $41
-  · PoolScout score <b>16/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $716 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $41, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $2,944 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $119, 5 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(JAN8EUnukvDgsox6VmPyZ22ZhMGH1bAuxAJ84845pump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(JAN8EUnukvDgsox6VmPyZ22ZhMGH1bAuxAJ84845pump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/JAN8EUnukvDgsox6VmPyZ22ZhMGH1bAuxAJ84845pump/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
   <h3>OLS / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>3AqyvjcZkW1Ka8KAnZoTATXrmeE26AEUhShFAudvhubo</code> · DEX pump-fun
-  · created 2026-12-31T14:23:38Z
-  · reserve $1,384
-  · 24h volume $25
-  · PoolScout score <b>16/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,384 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $25, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <p class="meta">Pool <code>DsaGihB7xsb5v46J1KhUVYFLe3sb2XNkqaqFsrDk7ixJ</code> · DEX pump-fun
+  · created 2027-01-01T14:51:21Z
+  · reserve $1,595
+  · 24h volume $361
+  · PoolScout score <b>27/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,595 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $361, 3 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(6aCwnhxSVMtXDtCuxaubbR8BW8HALM1eXas6LeMQpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(6aCwnhxSVMtXDtCuxaubbR8BW8HALM1eXas6LeMQpump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/6aCwnhxSVMtXDtCuxaubbR8BW8HALM1eXas6LeMQpump/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>6YcK / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>4WYvpxXh9z1hJLLpYApwjGmyoPeKnX2A1QYqNPu8ymsH</code> · DEX pump-fun
-  · created 2026-12-31T14:23:34Z
-  · reserve $800
-  · 24h volume $64
-  · PoolScout score <b>16/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $800 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $64, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <h3>STURDY / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>4Yoy8nJpB2A6HwxxDsF2oyN2NtWBtmWK4mumjyRMddEj</code> · DEX pumpswap
+  · created 2027-01-01T14:51:28Z
+  · reserve $67
+  · 24h volume $1,082
+  · PoolScout score <b>25/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $67 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Activity</b></td><td>24h volume $1,082 from 35 unique traders</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>DELWEN / ドパガキ <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>EmYb2GyDLaqMHcbXUwibDoadYqFit3EwbGooDWeNFB11</code> · DEX pump-fun
-  · created 2026-12-31T14:23:27Z
-  · reserve $727
-  · 24h volume $28
-  · PoolScout score <b>16/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $727 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $28, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <h3>FOMOCAT / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>AiNQipeB8jckUVbfheEEZv6w2XK3LTgp37FBUwBBN6Mv</code> · DEX pump-fun
+  · created 2027-01-01T14:51:08Z
+  · reserve $2,771
+  · 24h volume $125
+  · PoolScout score <b>24/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $2,771 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $125, 3 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(G5sL9MGRFGeBFXRQgrazxLytDtkmNqXFS5G5Dtq4pump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(G5sL9MGRFGeBFXRQgrazxLytDtkmNqXFS5G5Dtq4pump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/G5sL9MGRFGeBFXRQgrazxLytDtkmNqXFS5G5Dtq4pump/info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>6YcK / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>7Azu7hqCc477n1kcHmWFD4UA3TQnHFXgTvT3NtkxD2oi</code> · DEX pump-fun
-  · created 2026-12-31T14:23:29Z
-  · reserve $769
-  · 24h volume $315
+  <h3>SaberQueen / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>5VBmVkjjzQBVXVMMk6QnMk539tJLBVKw6WAeFY4CoTZy</code> · DEX pump-fun
+  · created 2027-01-01T14:51:39Z
+  · reserve $1,737
+  · 24h volume $78
+  · PoolScout score <b>24/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,737 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $78, 3 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Mint authority</b></td><td>renounced (mintAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(26M9ZvQmdAe41useEGzy494uJhTod8Y6KbzrGg1spump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>✓</td><td><b>Freeze authority</b></td><td>renounced (freezeAuthority is null on-chain)</td><td class='src'>Solana RPC getAccountInfo(26M9ZvQmdAe41useEGzy494uJhTod8Y6KbzrGg1spump) via https://api.mainnet-beta.solana.com</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>!</td><td><b>Project presence</b></td><td>no website or socials on file</td><td class='src'>GeckoTerminal API (CoinGecko onchain data) GET /networks/solana/tokens/26M9ZvQmdAe41useEGzy494uJhTod8Y6KbzrGg1spump/info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>$RGB / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>2ATWjyVLPyjJbr6fJy7FCpy29JJZnpMxSvLS8D9s1LoP</code> · DEX pump-fun
+  · created 2027-01-01T14:51:45Z
+  · reserve $688
+  · 24h volume $27
+  · PoolScout score <b>16/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $688 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $27, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>GEMÉ / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>Qkz7Z6UVQzaCcGXJU4qoSMeRT53dkJhKmaVruPUfXZR</code> · DEX pump-fun
+  · created 2027-01-01T14:51:42Z
+  · reserve $1,348
+  · 24h volume $68
   · PoolScout score <b>15/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $769 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $315, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,348 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $68, 3 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>CAT / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>7jnPaphSerTeuVBpZmxqo8GDmeszTBjT4E4winkGik6</code> · DEX pump-fun
-  · created 2026-12-31T14:23:43Z
-  · reserve $100
-  · 24h volume $188
+  <h3>quANT / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>D3igxydEzof8f2e5JK2H57iR1jdLe9eCfDDyhXyi3AHv</code> · DEX pump-fun
+  · created 2027-01-01T14:51:25Z
+  · reserve $1,208
+  · 24h volume $441
+  · PoolScout score <b>15/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,208 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $441, 6 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>Aeca / SRP <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>5dE1np4Qswy7yzNqKXQSjk65VYUbfRKEpCojKF7psS7V</code> · DEX pump-fun
+  · created 2027-01-01T14:51:07Z
+  · reserve $655
+  · 24h volume $38
   · PoolScout score <b>14/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $100 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $188, 11 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $655 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $38, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>LUNARFIN / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>RGZtogPsN1GaTtk128qpDf2hJc1y7Hsi7R3eSgSxhPt</code> · DEX pump-fun
-  · created 2026-12-31T14:23:31Z
-  · reserve $463
-  · 24h volume $113
-  · PoolScout score <b>14/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $463 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $113, 10 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>CHAROC / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>AipPzFG4CJFiUdNfAwzWCTqJK7ezQiMYQkDkNPSWeWEH</code> · DEX pump-fun
-  · created 2026-12-31T14:23:35Z
-  · reserve $1,443
+  <h3>JUNGRA / SRP <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>8KqTSgQpCpgnogbWStzePc9mEHBfnfke8qLqfHHSbbCb</code> · DEX pump-fun
+  · created 2027-01-01T14:51:28Z
+  · reserve $676
   · 24h volume $92
   · PoolScout score <b>13/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,443 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $92, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $676 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $92, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>SHINYCOO / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>2wSUEz8wVVxopuB8ZAwC6ZXshtgMPesmTW3CYQb5JCeL</code> · DEX pump-fun
+  · created 2027-01-01T14:51:27Z
+  · reserve $601
+  · 24h volume $82
+  · PoolScout score <b>13/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $601 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $82, 6 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>NOVALUE / SRP <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>F2A8GEeWvkZaEfKQtkmE35mY1K1fsd3ZxUToCFcQNiL7</code> · DEX pump-fun
+  · created 2027-01-01T14:51:06Z
+  · reserve $636
+  · 24h volume $144
+  · PoolScout score <b>13/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $636 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $144, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>$OP / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>EsHzLH5Jj5XfuUTyfWmBphZejbPPGLuQq5uyRSr7sDqJ</code> · DEX pump-fun
+  · created 2027-01-01T14:51:55Z
+  · reserve $971
+  · 24h volume $25
+  · PoolScout score <b>11/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $971 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $25, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>READ / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>Gj7J68NbgEA9hdFXPAM9u4AN4QiwZgR4q6oE6qpJ6ixa</code> · DEX pump-fun
+  · created 2027-01-01T14:51:33Z
+  · reserve $1,341
+  · 24h volume $6
+  · PoolScout score <b>11/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,341 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $6, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>song / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>9YGbtaZwVYgKEsnhnXiDaweZu9gRnrAdFXa2Y7n16niG</code> · DEX pump-fun
+  · created 2027-01-01T14:51:31Z
+  · reserve $345
+  · 24h volume $141
+  · PoolScout score <b>11/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $345 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $141, 4 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>Aeca / SRP <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>5U32HxTY5LxPd34FeC5JiA4r1gBvTprLmWJ3KTXssxoq</code> · DEX pump-fun
+  · created 2027-01-01T14:51:06Z
+  · reserve $703
+  · 24h volume $48
+  · PoolScout score <b>11/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $703 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $48, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>FERSPE / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>3grpMerFHGFQyVruxFVFJGBLrpULQY1EsR8UyEPhEeRT</code> · DEX pump-fun
+  · created 2027-01-01T14:51:35Z
+  · reserve $1,343
+  · 24h volume $2
+  · PoolScout score <b>9/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,343 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $2, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>SATINU / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>4ABNRthEStWQaBgjxtyYHQPDa2mDNJKjvE9oMPmNSTdX</code> · DEX pump-fun
+  · created 2027-01-01T14:51:19Z
+  · reserve $1,518
+  · 24h volume $33
+  · PoolScout score <b>9/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,518 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $33, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
   <h3>$GOAT / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>AVQ8BPg2iJs7T2TwYzooqt23jQ21mNHt8uTnnkqPYMtc</code> · DEX pump-fun
-  · created 2026-12-31T14:23:49Z
-  · reserve $1,462
-  · 24h volume $6
-  · PoolScout score <b>11/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,462 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $6, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>6YcK / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>E3aAbMZJ78YRJuFMQUyjB9NSuE7W9pyAR3bcEoxX6ezB</code> · DEX pump-fun
-  · created 2026-12-31T14:23:32Z
-  · reserve $785
-  · 24h volume $62
-  · PoolScout score <b>11/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $785 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $62, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>ORGRAR / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>A8jzmS486TMdNtvGt2h1PmGdxBW7Jy4muyUtzVLcwKCA</code> · DEX pump-fun
-  · created 2026-12-31T14:23:26Z
-  · reserve $807
-  · 24h volume $154
-  · PoolScout score <b>11/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $807 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $154, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>NOVALUE / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>7NoyNNNQb9qN82zYFxnoKiKViRd1TMwnQDLtmkXdtBqR</code> · DEX pump-fun
-  · created 2026-12-31T14:23:30Z
-  · reserve $811
-  · 24h volume $199
-  · PoolScout score <b>10/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $811 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $199, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
-</article>
-
-<article class="card" style="border-left:6px solid #b3261e">
-  <h3>NOVALUE / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>HR35w5eVDxdP67sBxakM9rjaeShnndREpxNLKecaMMZm</code> · DEX pump-fun
-  · created 2026-12-31T14:23:39Z
-  · reserve $778
-  · 24h volume $341
+  <p class="meta">Pool <code>41tMWDkidb35YX7endcQG1KNtEmfhQS3arpGPmURgEsG</code> · DEX pump-fun
+  · created 2027-01-01T14:51:44Z
+  · reserve $1,250
+  · 24h volume $36
   · PoolScout score <b>8/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $778 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $341, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,250 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $36, 3 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>att / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>G5bTjytUPJAWQCxuJXtpi3gWUgQRdu4kRLU7bemfgBBF</code> · DEX pump-fun
-  · created 2026-12-31T14:23:53Z
-  · reserve $1,316
+  <h3>test / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>GHBP4XQif25oTk4JpbWjBJoL8iBt3X6xG1DGzMuMqV1m</code> · DEX pump-fun
+  · created 2027-01-01T14:51:58Z
+  · reserve $1,344
   · 24h volume $6
   · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,316 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $6, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,344 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $6, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
 </article>
 
 <article class="card" style="border-left:6px solid #b3261e">
-  <h3>DO NOT BUY / Afterglow <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
-  <p class="meta">Pool <code>GmvLWrHeHYKqA3kyraFekopJjD2sj5rLdh7Vq9JvecZM</code> · DEX pump-fun
-  · created 2026-12-31T14:23:36Z
-  · reserve $761
-  · 24h volume $15
+  <h3>MAGNINI / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>5B1PJh9zeyhWjAvGjMn5cm93ZJ4cpDniid8eDHQ7v2bZ</code> · DEX pump-fun
+  · created 2027-01-01T14:51:55Z
+  · reserve $1,427
+  · 24h volume $98
   · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
-  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $761 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $15, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,427 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $98, 7 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>SOLENGERS / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>tsbccZxPv4vu6BKDYBuU5aMvsnUxqb3WnA34uHwtaMD</code> · DEX pump-fun
+  · created 2027-01-01T14:51:53Z
+  · reserve $1,730
+  · 24h volume $30
+  · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,730 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $30, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>2027 / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>FYMWvq3qbNMWKw9Vgj6Q3YmbynskbBxm1TByCNwkWDmh</code> · DEX pump-fun
+  · created 2027-01-01T14:51:50Z
+  · reserve $497
+  · 24h volume $3
+  · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $497 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $3, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>TGRADE / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>6zUmVaWtypehfqru9VpbvuTgny5v8AXXKKuLLrH7CsNu</code> · DEX raydium-launchlab
+  · created 2027-01-01T14:51:39Z
+  · reserve $1,721
+  · 24h volume $86
+  · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,721 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $86, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>SATALVE / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>BvGCtxA21omjKcYSaxRAj5hzgBoSo3URHoc1fk44uRNL</code> · DEX pump-fun
+  · created 2027-01-01T14:51:38Z
+  · reserve $1,428
+  · 24h volume $119
+  · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,428 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $119, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>REPUBL27 / SOL <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>HBfPdfB63ZXyru2TUx8dYPEmkgBX2z8ampNen6Tot6Pd</code> · DEX pump-fun
+  · created 2027-01-01T14:51:31Z
+  · reserve $1,346
+  · 24h volume $4
+  · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $1,346 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $4, 2 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=1</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
+</article>
+
+<article class="card" style="border-left:6px solid #b3261e">
+  <h3>SRCAT / SRP <span class="verdict" style="color:#b3261e">⛔ REJECT</span></h3>
+  <p class="meta">Pool <code>DcyukLeMGCrcE3H8n3Xcfc9FYRJr2iRqZvZNfSXHgm5U</code> · DEX pump-fun
+  · created 2027-01-01T14:51:15Z
+  · reserve $702
+  · 24h volume $0
+  · PoolScout score <b>6/100</b> <span class="src">(our own heuristic, not CoinGecko's)</span></p>
+  <table><tr><td>✗</td><td><b>Liquidity</b></td><td>reserve $702 &lt; floor $5,000</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✗</td><td><b>Activity</b></td><td>24h volume $0, 1 unique traders (floor $1,000 / 10 traders)</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>✓</td><td><b>Age</b></td><td>pool created 0.1h ago</td><td class='src'>CoinGecko API GET /onchain/networks/solana/new_pools?page=2</td></tr><tr><td>?</td><td><b>Mint authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Freeze authority</b></td><td>authority check unavailable this run</td><td class='src'>CoinGecko token info / Solana RPC getAccountInfo</td></tr><tr><td>?</td><td><b>Holder concentration</b></td><td>holder-concentration check unavailable this run</td><td class='src'>CoinGecko top_holders / Solana RPC getTokenLargestAccounts</td></tr><tr><td>?</td><td><b>Project presence</b></td><td>token info unavailable (needs CoinGecko API key or GT fallback)</td><td class='src'>CoinGecko token info</td></tr></table>
 </article>
 <footer>
 <p>Data by <b>CoinGecko API</b> (onchain endpoints) and the Solana JSON-RPC. PoolScout scores are our own
